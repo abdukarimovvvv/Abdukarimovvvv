@@ -61,9 +61,9 @@ function stats(){
  entries.forEach(([name,n],i)=>{
   const x=35+i*118, count=n?Math.max(1,Math.round(Math.log10(n+1)*3)):0;
   for(let k=0;k<Math.min(10,count);k++)for(let col=0;col<4;col++)b+=dot(x+col*16,273-k*16,1+Math.min(3,Math.floor(k/2)),i*8+k+col,12);
-  b+=text(x+30,273-Math.min(10,count)*16,n.toLocaleString('en-US'),21,p.fg,'text-anchor="middle"')+text(x+30,314,name,12,p.muted,'text-anchor="middle"');
+  b+=text(x+30,273-Math.min(10,count)*16,(i<3&&data.calendar.totalContributions===0?'—':n.toLocaleString('en-US')),21,p.fg,'text-anchor="middle"')+text(x+30,314,name,12,p.muted,'text-anchor="middle"');
  });
- return b+text(30,347,`Public, owned, non-fork repos · ${data.updated}`,11,p.muted);
+ return b+text(30,347,(data.calendar.totalContributions===0?'Activity unavailable · public repos only':`Public, owned, non-fork repos · ${data.updated}`),11,p.muted);
 }
 function languageShares(languages){
  const groups=languages.slice(0,5).map(x=>({...x}));
@@ -100,7 +100,8 @@ function streak(){
   b+=`<g><title>${d.date}: ${d.contributionCount} contributions</title>`+rect(x,y,12,14,p.grid[levels[d.contributionLevel]],anim(col+row)+(best.has(d.date)?` stroke="${p.accent}" stroke-width="1"`:''))+'</g>';
  }));
  ['M','W','F'].forEach((d,i)=>{b+=text(30,128+i*38,d,10,p.muted);});
- b+=text(970,111,data.calendar.totalContributions.toLocaleString('en-US'),34,p.accent)+text(970,137,'contributions',13,p.muted)+text(970,175,current+' days',24)+text(970,198,'current streak',13,p.muted)+text(970,236,longest+' days',24)+text(970,259,'longest streak',13,p.muted);
+ if(data.calendar.totalContributions===0){b+=text(970,125,'NO PUBLIC',20,p.accent)+text(970,155,'ACTIVITY DATA',20,p.accent)+text(970,194,'Privacy respected.',13,p.muted)+text(57,266,'GitHub has not returned public contribution data for this period.',13,p.muted);}
+ else b+=text(970,111,data.calendar.totalContributions.toLocaleString('en-US'),34,p.accent)+text(970,137,'contributions',13,p.muted)+text(970,175,current+' days',24)+text(970,198,'current streak',13,p.muted)+text(970,236,longest+' days',24)+text(970,259,'longest streak',13,p.muted);
  if(longest)b+=text(57,266,`Longest: ${days[end-longest+1].date} — ${days[end].date}`,12,p.muted);
  return b;
 }

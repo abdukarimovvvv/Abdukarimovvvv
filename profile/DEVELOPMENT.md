@@ -21,7 +21,9 @@ changes. It uses GitHub's built-in token. No personal token is stored.
 Repository and language statistics include public, owned, non-fork repos.
 Commit, PR and issue statistics cover the contribution calendar's last
 12 months. A current streak may continue through yesterday if today has
-no contributions yet. Data that GitHub doesn't return is never invented.
+no contributions yet. If GitHub returns no public activity, activity
+counts and streaks are marked unavailable, since a private profile can
+also return an empty calendar. Data is never invented.
 
 Without a token, fetch keeps the local cache; without a cache, render
 explicitly shows `Data unavailable` in the affected cards. Fetch failures
