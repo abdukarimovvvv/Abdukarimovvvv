@@ -1,0 +1,25 @@
+{
+  "username": "abdukarimovvvv",
+  "name": "OYBEK",
+  "role": "Vibe coder · AI-assisted development",
+  "location": "Moscow",
+  "about": [
+    "Собираю продукты для веба вместе с AI",
+    "Изучаю искусство хорошего промпта",
+    "Мой code review — это диалог с AI",
+    "Открыт к совместным проектам"
+  ],
+  "stack": ["JavaScript", "TypeScript", "Python", "C++", "React", "Next.js", "NestJS", "FastAPI", "PostgreSQL", "Docker", "Git", "Linux", "Bash", "Vue.js", "Flask", "GitHub"],
+  "projects": [
+    {"name": "LoadixVPN", "description": "Python-проект из моей коллекции", "language": "Python", "tags": ["Python", "VPN"]},
+    {"name": "fastapi_music", "description": "Эксперименты с музыкой и вебом", "language": "HTML", "tags": ["Web", "Music"]},
+    {"name": "SmartCalc_v2", "description": "Калькулятор на C++", "language": "C++", "tags": ["C++", "Calculator"]},
+    {"name": "CPP_Matrix_plus", "description": "Работа с матрицами на C++", "language": "C++", "tags": ["C++", "Math"]}
+  ],
+  "links": [
+    {"label": "GitHub", "url": "https://github.com/abdukarimovvvv", "icon": "GitHub"},
+    {"label": "Instagram", "url": "https://instagram.com/abdukarimovvvv.7", "icon": "Instagram"},
+    {"label": "YouTube", "url": "https://youtube.com/@MovieLaboratoryPro", "icon": "YouTube"},
+    {"label": "Email", "url": "mailto:oybekabdukarimov5@gmail.com", "icon": "Gmail"}
+  ]
+}

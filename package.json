@@ -1,0 +1,29 @@
+{
+  "name": "abdukarimov-profile-redesign",
+  "version": "1.0.0",
+  "description": "Animated contribution-square cards for the OYBEK GitHub profile",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "verify": "node profile/verify.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdukarimovvvv/Abdukarimovvvv.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/abdukarimovvvv/Abdukarimovvvv/issues"
+  },
+  "homepage": "https://github.com/abdukarimovvvv/Abdukarimovvvv#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "private": true
+}
